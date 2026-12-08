@@ -4,6 +4,7 @@
   "categories": ["productivity_information"],
   "codeowners": ["@rgerbranda"],
   "config_flow": true,
+  "connectivity": ["cloud"],
   "dependencies": [],
   "documentation": "https://github.com/rgerbranda/rbfa",
   "iot_class": "cloud_polling",
